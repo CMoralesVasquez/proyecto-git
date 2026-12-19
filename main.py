@@ -5,7 +5,7 @@ print("Usando la terminal")
 print("Mas cambios")
 print("branch")
 
-n = int(input("Ingrese valor"))
+n = int(input("Ingrese valor: "))
 if n > 100:
     print("Es mayor a 100")
 else:
