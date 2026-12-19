@@ -11,4 +11,6 @@ if n > 100:
 else:
     print("Es menor a 100")
 
-print("Vamos a presentar los numeros del 1 al 10: ")
+print("Vamos a presentar los numeros del 1 al 4: ")
+for i in range(1, 5):
+    print(i)
