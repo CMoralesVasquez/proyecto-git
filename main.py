@@ -10,3 +10,5 @@ if n > 100:
     print("Es mayor a 100")
 else:
     print("Es menor a 100")
+
+print("Vamos a presentar los numeros del 1 al 10: ")
