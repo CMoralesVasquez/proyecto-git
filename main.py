@@ -1,6 +1,24 @@
-print("Hola mundo")
+class Animal:
+    def __init__(self, nombre):
+        self.nombre = nombre
+        self.hambre = 50
+    def comer(self):
+        if self.hambre >= 0:
+            self.hambre -= 10
+        else:
+            print("Lleno")
 
-for i in range(1, 11):
-    print(i)
+class Terrestre(Animal):
+    def correr(self):
+        print(f"{self.nombre} corre")
 
-print("Listo")
+class Aereo(Animal):
+    def volar(self):
+        print(f"{self.nombre} vuela")
+
+class Acuatico(Animal):
+    def nadar(self):
+        print(f"{self.nombre} nada")
+
+prueba = Acuatico("Pescado")
+prueba.nadar()
