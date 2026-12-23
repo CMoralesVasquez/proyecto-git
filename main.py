@@ -23,13 +23,14 @@ class Acuatico(Animal):
 class Pato(Terrestre, Aereo, Acuatico):
     pass
 
-print("----MENU DE ANIMALES----")
-print("1) TERRESTRE")
-print("2) ACUATICO")
-print("3) AEREO")
-print("4) PATO")
+#print("----MENU DE ANIMALES----")
+#print("1) TERRESTRE")
+#print("2) ACUATICO")
+#print("3) AEREO")
+#print("4) PATO")
 
 while True:
+    break
     try:
         while True:
             a = int(input("Ingrese la opcion y veremos que es lo que puede hacer: "))
@@ -78,3 +79,12 @@ while True:
         
     except (AttributeError, ValueError):
             print("No puede hacer eso")
+
+print("------------------------")
+print("PRACTICA CON ARCHIVOS")
+print("------------------------")
+with open("texto.txt", "w") as archivo:
+    archivo.write("Hola mundo\n")
+
+with open("texto.txt", "a") as archivo:
+    archivo.write("Aprendiendo a usar archivos")
