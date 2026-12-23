@@ -76,5 +76,5 @@ while True:
 
         break
         
-    except AttributeError, ValueError:
+    except (AttributeError, ValueError):
             print("No puede hacer eso")
